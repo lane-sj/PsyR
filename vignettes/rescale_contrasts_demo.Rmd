@@ -439,8 +439,8 @@ Such that the resulting product interaction contrast was as follows:
 
 ```{r, drug_int}
 drug_int <- list(
-  "drug_int" = c(0.5, 0.5, -1, -0.25, -0.25, 0.5, -1, 0.5, 0.5, 
-                 -0.5, -0.5, 1, 0.25, 0.25, -0.5, 1, -0.5, -0.5)
+  "drug_int" = c(0.5, -0.25, -0.25, 0.5, -0.25, -0.25, -1, 0.5, 0.5, -0.5, 
+                 0.25, 0.25, -0.5, 0.25, 0.25, 1, -0.5, -0.5)
 )
 ```
 
